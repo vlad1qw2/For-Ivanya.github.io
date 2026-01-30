@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>З Днем Ангела, мамо 💖</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background: linear-gradient(135deg, #ffb6c1, #ffe4e1);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            overflow: hidden;
+        }
+
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            max-width: 420px;
+            z-index: 10;
+        }
+
+        h1 {
+            color: #d6336c;
+        }
+
+        p {
+            font-size: 18px;
+            color: #333;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 15px 25px;
+            font-size: 18px;
+            background: #d6336c;
+            color: white;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #ad2954;
+            transform: scale(1.05);
+        }
+
+        .snowflake {
+            position: fixed;
+            top: -10px;
+            color: white;
+            font-size: 1em;
+            user-select: none;
+            animation: fall linear infinite;
+            opacity: 0.8;
+        }
+
+        @keyframes fall {
+            0% {
+                transform: translateY(-10px);
+            }
+            100% {
+                transform: translateY(110vh);
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>З Днем Ангела, мамо 💐</h1>
+    <p>
+        Дякую тобі за все ❤️  
+        Нехай ангел завжди оберігає тебе ✨
+    </p>
+
+    <button onclick="openSong()">
+        🎶 Натисни, щоб почути пісню
+    </button>
+</div>
+
+<script>
+    function openSong() {
+        // відкриває конкретну пісню
+        window.open(
+            "https://www.youtube.com/watch?v=N3BjRp8QvSc&list=RDN3BjRp8QvSc&start_radio=1",
+            "_blank"
+        );
+    }
+
+    const snowflakesCount = 40;
+
+    for (let i = 0; i < snowflakesCount; i++) {
+        const snowflake = document.createElement("div");
+        snowflake.className = "snowflake";
+        snowflake.innerHTML = "❄";
+
+        snowflake.style.left = Math.random() * 100 + "vw";
+        snowflake.style.animationDuration = (5 + Math.random() * 5) + "s";
+        snowflake.style.fontSize = (10 + Math.random() * 20) + "px";
+        snowflake.style.opacity = Math.random();
+
+        document.body.appendChild(snowflake);
+    }
+</script>
+
+</body>
+</html>
